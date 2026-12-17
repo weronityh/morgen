@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #111111;
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+.menu {
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 16px;
+    background-color: #000000;
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 6px;
+    margin-bottom: 6px;
+}
+
+.btn:hover {
+    background-color: #444444;
+}
+.foto-right {
+    float: right;           /* Выравнивание по правому краю */
+    width: 240px;           /* Ширина картинки (можете поменять) */
+    margin-left: 20px;      /* Отступ от текста слева */
+    margin-bottom: 10px;    /* Отступ снизу */
+    border-radius: 6px;     /* Легкое скругление углов */
+}
